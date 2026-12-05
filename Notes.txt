@@ -1,1 +1,3 @@
 My first Git command
+
+My second line - notes has been updated for reference
